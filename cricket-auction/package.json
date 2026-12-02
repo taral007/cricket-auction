@@ -1,0 +1,19 @@
+{
+  "name": "cricket-auction",
+  "version": "0.1.0",
+  "private": true,
+  "description": "IPL-style live cricket auction platform (Milestone 1: auction engine prototype)",
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "dev": "concurrently -n server,client -c cyan,magenta \"npm:dev:server\" \"npm:dev:client\"",
+    "dev:server": "npm run dev -w server",
+    "dev:client": "npm run dev -w client",
+    "start": "npm run dev"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}

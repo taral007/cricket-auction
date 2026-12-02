@@ -1,0 +1,6 @@
+{
+  "//": "Only restart the server when SOURCE code changes. Do NOT restart when the data file (server/data/auction.json) or uploaded photos change at runtime — otherwise every save would bounce the server and drop live auction connections.",
+  "watch": ["src"],
+  "ext": "js",
+  "ignore": ["data/*", "uploads/*"]
+}

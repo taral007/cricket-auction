@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+.env
+
+# runtime data (created automatically on first run)
+server/data/
+server/uploads/
